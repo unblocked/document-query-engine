@@ -1,4 +1,25 @@
-# Beyond RAG: Structured Query Synthesis for Engineering Context
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=document_query_engine">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">Beyond RAG: Structured Query Synthesis for Engineering Context</h3>
+  </a>
+</p>
+
+<p align="center">
+  Natural language → validated MongoDB aggregation pipelines over GitHub PR/issue data. Workshop: Beyond RAG.
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=document_query_engine"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=document_query_engine"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=document_query_engine"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=document_query_engine"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 Workshop project. Build a structured query engine that turns natural language into
 validated MongoDB aggregation pipelines over GitHub PR and Issue data.
